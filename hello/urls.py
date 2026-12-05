@@ -1,6 +1,6 @@
 
 from django.urls import path
-from website.views import *
+from hello.views import *
 
 urlpatterns = [
     path('<str:name>',greet,name='greet'),
